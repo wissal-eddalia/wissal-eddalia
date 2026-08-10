@@ -1,6 +1,6 @@
 # Wissal Eddalia ; AI & Data Science Engineer
 
-4th-year AI & Data Science Engineering student at **ENSIA** (National School of Artificial Intelligence, Algeria).  
+5th-year AI & Data Science Engineering student at **ENSIA** (National School of Artificial Intelligence, Algeria).  
 I build end-to-end AI systems with a focus on **Geo-AI**, **NLP**, **computer vision**, and **time series analysis**  from research prototypes to production-grade platforms.
 
 ---
@@ -17,14 +17,14 @@ I build end-to-end AI systems with a focus on **Geo-AI**, **NLP**, **computer vi
 ## Selected Projects
 
 | Project | Stack | Highlights |
-|---|---|---|
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [ACIETS — GHG Monitoring Platform](https://github.com/wissal-eddalia/ACIETS_ASAL_DEVTEAM) | FastAPI · React · PostGIS · PyTorch | National-scale platform; 11-table DB, 5 microservices, STARCOP fine-tuning |
 | [Research Production Analysis](https://github.com/wissal-eddalia) | SPECTER2 · Transformers · NLP | F1-micro 0.8728, ROC-AUC 0.9995 over 1.4M papers |
-| [Satellite Object Detection](https://github.com/wissal-eddalia) | YOLOv8 · Remote Sensing |  3rd place — LASAL/SecAI Hackathon 2024 |
+| [Satellite Object Detection](https://github.com/wissal-eddalia) | YOLOv8 · Remote Sensing | 3rd place — LASAL/SecAI Hackathon 2024 |
 | [Geographic Segmentation System](https://github.com/Besmaladjb/Djezzy-Geographic-Segmentation) | Clustering · NLP · React/GeoJSON | Telecom antenna placement for Djezzy |
-| [AI Supply-chain-and-logistics Optimization](https://github.com/abid-sara/Supply-chain-and-logistics) | Python · BFS/A* · Folium | Optimized transport routes across Algerian wilayas |
+| [AI Supply-chain-and-logistics Optimization](https://github.com/abid-sara/Supply-chain-and-logistics) | Python · BFS/A\* · Folium | Optimized transport routes across Algerian wilayas |
 | [Time Series Analysis](https://github.com/wissal-eddalia/TimeSeries) | R · SARIMA · scikit-learn | U.S. Natural Gas Production 1973–2024; energy policy insights |
-
+| [PSO Feature Selection](https://github.com/LyesHADJAR/pso-feature-selection) | Python · PSO · Optimization · Machine Learning | Robust feature selection using Particle Swarm Optimization; dimensionality reduction and improved classification performance |
 ---
 
 ## Technical Skills
