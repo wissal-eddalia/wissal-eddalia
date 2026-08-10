@@ -24,7 +24,9 @@ I build end-to-end AI systems with a focus on **Geo-AI**, **NLP**, **computer vi
 | [Geographic Segmentation System](https://github.com/Besmaladjb/Djezzy-Geographic-Segmentation) | Clustering · NLP · React/GeoJSON | Telecom antenna placement for Djezzy |
 | [AI Supply-chain-and-logistics Optimization](https://github.com/abid-sara/Supply-chain-and-logistics) | Python · BFS/A\* · Folium | Optimized transport routes across Algerian wilayas |
 | [Time Series Analysis](https://github.com/wissal-eddalia/TimeSeries) | R · SARIMA · scikit-learn | U.S. Natural Gas Production 1973–2024; energy policy insights |
-| [PSO Feature Selection](https://github.com/LyesHADJAR/pso-feature-selection) | Python · PSO · Optimization · Machine Learning | Robust feature selection using Particle Swarm Optimization; dimensionality reduction and improved classification performance |
+| [PSO Feature Selection](https://github.com/LyesHADJAR/pso-feature-selection) | Python · PSO · Optimization · Machine Learning | Feature selection using Particle Swarm Optimization for dimensionality reduction and improved classification |
+| [Student Rewards DApp](https://github.com/NadaZanoun/Student-Reward-DApp) | Solidity · Ethereum · Hardhat · React · Ethers.js · MetaMask | Blockchain-based student rewards and credentials; ERC20 rewards, ERC721 soulbound certificates, attendance tracking, and role-based access control |
+| [EEG Sleep Stage Classification](https://github.com/abid-sara/EEG) | Python · EEG · Machine Learning · Signal Processing | Automated classification of human sleep stages from EEG data for sleep-disorder diagnosis and brain-health analysis |
 ---
 
 ## Technical Skills
