@@ -7,11 +7,12 @@ I build end-to-end AI systems with a focus on **Geo-AI**, **NLP**, **computer vi
 
 ## Current Work
 
-- 🛰️ **Algerian Space Agency (ASAL)** — Intern
-  Contributed to the development of ACIETS, Algeria's first sovereign satellite-based GHG monitoring platform. Fine-tuned STARCOP U-Net for methane plume detection and implemented ANN & Random Forest forecasting models.
-- 🏛️ **Algerie Poste** — Software Development Intern  
-  Building an AI-powered internal audit questionnaire platform with automated scoring and AI-generated recommendations.
-
+- 🤖 **LLM-Based API Integration Assistant** — Final-Year Research Project (PFE)  
+  *ENSIA × University of Nantes × Salvia*  
+  Developing an agentic LLM-based assistant for enterprise API integration, 
+  focusing on natural language understanding, workflow generation, API 
+  grounding, and automated validation. Exploring the intersection of 
+  generative AI, multi-agent systems, and software engineering.
 ---
 
 ## Selected Projects
