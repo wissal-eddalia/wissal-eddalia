@@ -27,6 +27,7 @@ I build end-to-end AI systems with a focus on **Geo-AI**, **NLP**, **computer vi
 | [PSO Feature Selection](https://github.com/LyesHADJAR/pso-feature-selection) | Python · PSO · Optimization · Machine Learning | Feature selection using Particle Swarm Optimization for dimensionality reduction and improved classification |
 | [Student Rewards DApp](https://github.com/NadaZanoun/Student-Reward-DApp) | Solidity · Ethereum · Hardhat · React · Ethers.js · MetaMask | Blockchain-based student rewards and credentials; ERC20 rewards, ERC721 soulbound certificates, attendance tracking, and role-based access control |
 | [EEG Sleep Stage Classification](https://github.com/abid-sara/EEG) | Python · EEG · Machine Learning · Signal Processing | Automated classification of human sleep stages from EEG data for sleep-disorder diagnosis and brain-health analysis |
+| [Motion Plausibility Profiler](https://github.com/wissal-eddalia/motion-plausibility-profiler) | Python · scikit-learn · JavaScript · Leaflet · SVG | Interactive geospatial platform for data quality and bias analysis; 5,202 bird observations, 8 anomaly detectors, AP of 0.72 for location errors and 0.49 for timestamp errors; pilot user study |
 ---
 
 ## Technical Skills
@@ -35,10 +36,10 @@ I build end-to-end AI systems with a focus on **Geo-AI**, **NLP**, **computer vi
 `Python` `C++` `JavaScript` `TypeScript` `R` `SQL`
 
 **AI & Machine Learning**  
-`Deep Learning` `NLP` `Computer Vision` `Time Series` `Reinforcement Learning` ``
+`Deep Learning` `NLP` `Computer Vision` `Time Series` `Reinforcement Learning` `Anomaly Detection` `Geospatial AI` `Data Quality` `Statistical Analysis`
 
 **Frameworks & Tools**  
-`FastAPI` `React` `Flutter` `PyTorch` `scikit-learn` `PostGIS`  `Git` `Mapbox` `QGIS`
+`FastAPI` `React` `Flutter` `PyTorch` `scikit-learn` `PostGIS` `Git` `Mapbox` `QGIS` `Leaflet` `SVG`
 
 ---
 
